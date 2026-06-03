@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign up Portal</title>
+    <style>
+        .error{
+            color:red;
+            font-size:12px;
+        }
+
+        .invalid{
+            border:2px solid red;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Signup Portal</h1>
+
+<form id="signupForm">
+
+    <label>Username</label><br>
+    <input type="text" id="username">
+    <span class="error" id="usernameError"></span>
+
+    <br><br>
+
+    <label>Email</label><br>
+    <input type="text" id="email">
+    <span class="error" id="emailError"></span>
+
+    <br><br>
+
+    <label>Password</label><br>
+    <input type="password" id="password">
+    <span class="error" id="passwordError"></span>
+
+    <br><br>
+
+    <input type="checkbox" id="terms">
+    Accept Terms and Conditions
+    <span class="error" id="termsError"></span>
+
+    <br><br>
+
+    <button type="submit">Sign Up</button>
+
+</form>
+
+<br>
+
+<button id="resendBtn" disabled>
+    Resend Verification (10)
+</button>
+
+<script src="validation.js"></script>
+<script src="async.js"></script>
+
+</body>
+</html>
